@@ -1,0 +1,30 @@
+
+> portfolio-nextjs@0.1.0 dev
+> next dev --webpack
+
+▲ Next.js 16.2.12 (webpack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.100.234:3000
+✓ Ready in 21.0s
+
+○ Compiling / ...
+ GET / 200 in 17.7s (next.js: 16.6s, application-code: 1110ms)
+○ Compiling /_not-found ...
+ GET /images/project-scolarite.jpg 404 in 7.9s (next.js: 7.1s, application-code: 777ms)
+⨯ The requested resource isn't a valid image for /images/project-scolarite.jpg received null
+ GET /images/project-pricetracker.jpg 404 in 1955ms (next.js: 784ms, application-code: 1171ms)
+⨯ The requested resource isn't a valid image for /images/project-pricetracker.jpg received null
+ GET /images/project-traffic.jpg 404 in 1966ms (next.js: 782ms, application-code: 1184ms)
+⨯ The requested resource isn't a valid image for /images/project-traffic.jpg received null
+ GET / 200 in 804ms (next.js: 71ms, application-code: 732ms)
+ GET / 200 in 287ms (next.js: 183ms, application-code: 104ms)
+[browser] Image with src "/images/portfolio.png" has "fill" and a height value of 0. This is likely because the parent element of the image has not been styled to have a set height.
+ GET /images/project-scolarite.jpg 404 in 946ms (next.js: 702ms, application-code: 245ms)
+⨯ The requested resource isn't a valid image for /images/project-scolarite.jpg received null
+ GET /images/project-pricetracker.jpg 404 in 938ms (next.js: 686ms, application-code: 253ms)
+⨯ The requested resource isn't a valid image for /images/project-pricetracker.jpg received null
+ GET /images/project-traffic.jpg 404 in 942ms (next.js: 684ms, application-code: 258ms)
+⨯ The requested resource isn't a valid image for /images/project-traffic.jpg received null
+ GET / 200 in 393ms (next.js: 251ms, application-code: 141ms)
+ GET /images/project-powerbi.jpg 404 in 1468ms (next.js: 850ms, application-code: 618ms)
+⨯ The requested resource isn't a valid image for /images/project-powerbi.jpg received null
